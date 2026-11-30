@@ -85,10 +85,29 @@ gala_home:
   subtitle: 羊年春晚
   date: 2027.02.13 · 周六
   buy: 抢购 VIP 早鸟票 · 立省 20%
+  notify: 开票时通知我
+  notify_short: 开票通知
   recap: 2026 春晚精彩回顾
   recruit_label: 2027 春晚 · 报名已截止
   ticket_title: VIP 早鸟票开售 · 限量 8 折
   ticket_description: 一张票，双重体验：享春晚最佳座位，预审节目抢先看。限量发售，先到先得。
+  form_title: 开票时，<br>第一时间告诉你
+  email: 邮箱
+  submit: 订阅开票通知
+  submitting: 正在提交…
+  verify_title: 请完成真人验证
+  verify_failed: 真人验证没有通过，请再试一次。
+  cancel: 取消
+  purpose: 仅用于本次春晚票务通知。
+  no_reservation: 订阅不代表购票或留座。
+  success: 请查收确认邮件
+  success_note: 我们已向你的邮箱发送了一封确认邮件。请点击邮件里的按钮，再在打开的页面上点「确认订阅」，订阅才会生效。没收到请查看垃圾邮件。
+  done: 完成
+  close: 关闭
+  required: 请填写邮箱。
+  unavailable: 开票提醒订阅暂未开放，请稍后再试。
+  error: 提交失败，请稍后重试。
+  demo: 演示模式：不会保存联系方式或发送通知。
 
 mf_hero:
   poster_label: 音乐节海报：打开购票窗口

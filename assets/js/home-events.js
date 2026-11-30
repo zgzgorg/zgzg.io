@@ -198,14 +198,16 @@
       },
     });
   });
-  root.querySelector('a[href="#gala-recruit"]').addEventListener('click',
-      (event) => {
-        event.preventDefault();
-        root.querySelector('#gala-recruit').scrollIntoView({
-          behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ?
-            'instant' : 'smooth',
-        });
+  const recruitLink = root.querySelector('a[href="#gala-recruit"]');
+  if (recruitLink) {
+    recruitLink.addEventListener('click', (event) => {
+      event.preventDefault();
+      root.querySelector('#gala-recruit').scrollIntoView({
+        behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ?
+          'instant' : 'smooth',
       });
+    });
+  }
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(([entry]) => {
       const visible = !entry.isIntersecting && entry.boundingClientRect.top < 0;

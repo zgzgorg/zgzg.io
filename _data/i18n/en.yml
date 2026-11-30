@@ -78,10 +78,29 @@ gala_home:
   subtitle: Lunar New Year Gala
   date: Saturday · February 13, 2027
   buy: Get VIP Early-Bird · 20% Off
+  notify: Notify me when tickets open
+  notify_short: Ticket alerts
   recap: 2026 Gala Highlights
   recruit_label: 2027 Gala · Applications closed
   ticket_title: VIP Early-Bird · Limited-Time 20% Off
   ticket_description: "One ticket, two experiences: premium seats at the Gala plus an exclusive sneak peek at audition performances. Limited quantity, first come, first served."
+  form_title: Be first to know<br>when tickets open
+  email: Email
+  submit: Subscribe to ticket alerts
+  submitting: Submitting…
+  verify_title: Please confirm you're human
+  verify_failed: The human check did not pass. Please try again.
+  cancel: Cancel
+  purpose: Only used for this gala's ticket announcements.
+  no_reservation: Subscribing does not purchase or reserve a seat.
+  success: Check your inbox
+  success_note: We sent you a confirmation email. Click the button in it, then click "Confirm" on the page that opens. Can't find it? Check your spam folder.
+  done: Done
+  close: Close
+  required: Please enter your email address.
+  unavailable: Ticket alert sign-up is not open yet. Please try again later.
+  error: Could not subscribe. Please try again later.
+  demo: 'Preview only: contact details are not saved and no alerts are sent.'
 
 mf_hero:
   poster_label: "Music Festival poster: open the ticket window"
