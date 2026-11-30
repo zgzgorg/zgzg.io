@@ -18,45 +18,21 @@ layout: default
 <div class="hero gala-bg"></div>
 <div class="container pt-5">
     <div class="home-section-header fade-in">
-      <div class="row align-items-start">
-        <!-- 左侧中文 -->
-        <div class="col-md-6 mb-3 mb-md-0">
-          <h2 class="gala-section-title">🐉 2026 载歌在谷 春节联欢晚会 🧧</h2>
+      <div class="row">
+        <div class="col-12">
+          <h2 class="gala-section-title">🐑 2027 载歌在谷 春节联欢晚会 🧧</h2>
           <div class="event-info">
-            <p class="event-info-line">📅 <b>时间:</b> 2026/02/14（周六）19:30</p>
+            <p class="event-info-line">📅 <b>时间:</b> 2027/02/13（周六）19:00</p>
             <p class="event-info-line">📍 <b>地点:</b> San Jose Center for the Performing Arts</p>
             <p class="event-info-line text-muted small">255 S Almaden Blvd, San Jose, CA 95113</p>
-
+            <p class="event-info-line">🎟️ <b>VIP 早鸟票限量 8 折：</b>春晚最佳座位 · 预审节目抢先看</p>
             <div class="ticket-action mt-3">
-              <a href="https://zgzg.li/2026-ticket-website" class="btn ticket-btn" target="_blank">
-                🎟️ 立即购票
+              <a href="https://zgzg.io/tickets" class="btn ticket-btn" target="_blank" rel="noopener noreferrer">
+                🎟️ 抢购 VIP 早鸟票
               </a>
-            </div>
-
-            <div class="ticket-faq mt-3">
-              <p>🔁 <b>退票政策:</b> 购票后 <b>24 小时内</b> 可无条件退票（手续费不退），超过 24 小时不可退票</p>
-              <p>👶 <b>儿童政策:</b> 4 岁及以下儿童，如 <b>不占用座位</b>，无需购票</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- 右侧英文 -->
-        <div class="col-md-6">
-          <h2 class="gala-section-title">🐉 2026 ZaiGeZaiGu Chinese New Year Gala 🧧</h2>
-          <div class="event-info">
-            <p class="event-info-line">📅 <b>Time:</b> 2026/02/14 (Sat) 7:30 PM</p>
-            <p class="event-info-line">📍 <b>Venue:</b> San Jose Center for the Performing Arts</p>
-            <p class="event-info-line text-muted small">255 S Almaden Blvd, San Jose, CA 95113</p>
-
-            <div class="ticket-action mt-3">
-              <a href="https://zgzg.li/2026-ticket-website" class="btn ticket-btn" target="_blank">
-                🎟️ Buy Tickets
-              </a>
-            </div>
-
-            <div class="ticket-faq mt-3">
-              <p>🔁 <b>Refund Policy:</b> Tickets can be refunded <b>within 24 hours</b> after purchase (fees non-refundable). After 24 hours, tickets are non-refundable.</p>
-              <p>👶 <b>Children Policy:</b> Children 4 and under do not need tickets if <b>no seat is required</b>.</p>
+              <button type="button" class="btn ticket-btn ticket-alert-btn" data-gala-open>
+                🔔 开票时通知我
+              </button>
             </div>
           </div>
         </div>
@@ -64,6 +40,7 @@ layout: default
     </div>
   </div>
 
+{% include gala-ticket-alert-dialog.html %}
 
 <div id="about-gala" class="tab-content fade-in">
     <div class="container pt-6 pb-6 pt-md-6 pb-md-6">
@@ -84,11 +61,10 @@ layout: default
     <div class="container">
         <div class="row">
             <div class="col text-center pb-4">
-                <h1 class="underline">🌟 2026马年春晚 🌟</h1>
+                <h1 class="underline">🌟 2026马年春晚精彩回顾 🌟</h1>
                 <p class="custom-text-style mt-3">
-                    2026载歌在谷春晚即将拉开帷幕！<br>
-                    我们从近百个节目和主持人报名中，遴选出最具创意与感染力的表演者。<br>
-                    以下为本届春晚节目与主持人名单。
+                    回顾2026载歌在谷春晚的精彩瞬间。<br>
+                    我们从近百份报名中遴选出优秀节目与主持人，以下是当晚的演出名单。
                 </p>
                 <p class="custom-text-style"><a href="/assets/files/gala_handbook.pdf" target="_blank">观众手册</a></p>
             </div>
@@ -102,7 +78,7 @@ layout: default
         </div>
 
         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
-            {% for host in site.data.data.2026-gala-hosts %}
+            {% for host in site.data.data["2026-gala-hosts"] %}
             <div class="col fade-in">
                 <div class="card host-card h-100 rounded-4">
                     <div class="host-img-wrapper mx-auto mt-4">
@@ -144,7 +120,7 @@ layout: default
         </div>
 
         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
-            {% for program in site.data.data.2026-gala-programs %}
+            {% for program in site.data.data["2026-gala-programs"] %}
             <div class="col fade-in">
                 <div class="card program-card h-100 rounded-4">
 

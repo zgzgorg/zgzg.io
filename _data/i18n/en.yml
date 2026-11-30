@@ -122,15 +122,14 @@ mf_hero:
   more: About the Festival →
 
 gala_2027:
-  title: "2027 Lunar New Year Gala: Call for Performers and Hosts"
+  title: "2027 Lunar New Year Gala: Tickets"
   subtitle: 2027 载歌在谷春节联欢晚会
   lines:
-    - '<b>Open call:</b> opens <span class="event-date">Sep 25, 2026</span>, <span class="event-date event-date-deadline">closes Nov 15, 2026</span>'
-    - '<b>First-round results:</b> <span class="event-date">Nov 22, 2026</span>; final selection of acts and hosts: <span class="event-date">Dec 20, 2026</span>'
-    - '<b>In-person audition:</b> <span class="event-date">Dec 5 - 6, 2026</span>, Bayside Performing Arts Center (tentative)'
-  note: Acts (except comedy skits) and hosts must attend the in-person audition to be selected. Comedy skits have a separate review in January 2027. Time and place to be announced.
+    - '<b>Applications:</b> <span class="event-date event-date-deadline">performer and host applications are closed</span>'
+    - '<b>Tickets:</b> <span class="event-date">VIP Early-Bird · 20% off</span> — premium seats and an exclusive audition sneak peek'
+  note: One ticket, two experiences. Limited quantity, first come, first served.
   show: '<b>Gala:</b> technical rehearsal on the evening of <span class="event-date">Feb 12, 2027</span>; full-day rehearsal and show on <span class="event-date">Feb 13, 2027</span>, San Jose Center for the Performing Arts (SJCPA)'
-  button: Sign Up to Perform or Host
+  button: Get VIP Early-Bird · 20% Off
 
 programmes:
   join_title: Join Us

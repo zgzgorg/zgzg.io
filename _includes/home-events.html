@@ -42,28 +42,6 @@
   .gala-sticky { position: fixed; z-index: 100; bottom: 0; left: 0; right: 0; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: rgba(255, 249, 240, .97); box-shadow: 0 -1px 12px #40131812; }
   .gala-sticky .gala-btn { max-width: 480px; margin: auto; }
   body.gala-sticky-visible { padding-bottom: 88px; }
-  html.gala-dialog-open { overflow: hidden; }
-  .gala-dialog { position: fixed; inset: auto 0 0; margin: 0 auto; padding: 34px 24px calc(24px + env(safe-area-inset-bottom)); width: 100%; max-width: 480px; max-height: calc(100vh - 24px); max-height: calc(100dvh - 24px); overflow-y: auto; overscroll-behavior: contain; box-sizing: border-box; border: 0; border-radius: 22px 22px 0 0; background: var(--gala-cream); color: #401318; }
-  .gala-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-  .gala-dialog::backdrop { background: #0009; }
-  .gala-handle { display: block; width: 48px; height: 5px; border-radius: 4px; background: #c8c1b7; position: absolute; top: 14px; left: calc(50% - 24px); touch-action: none; }
-  .gala-close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: #3b4652; font-size: 30px !important; cursor: pointer; }
-  .gala-dialog .gala-eyebrow { color: var(--gala-red); padding-right: 28px; margin-top: 10px; }
-  .gala-dialog h2 { color: var(--gala-red); font: 600 34px/1.35 'Noto Serif SC', 'Songti SC', 'SimSun', serif; margin: 14px 0 24px; }
-  .gala-dialog label { display: block; margin: 18px 0 8px; font-size: 15px; }
-  .gala-dialog input:not([type=checkbox]) { display: block; width: 100%; min-width: 0; height: 50px; border: 1px solid #d4d9df; border-radius: 8px; padding: 10px 14px; background: #fff; color: #24303d; box-sizing: border-box; }
-  #gala-subscribe .gala-btn { margin-top: 20px; }
-  .gala-success-note { font-size: 15px; line-height: 1.7; color: #59636d; margin: 0 0 20px; }
-  .gala-footnote { text-align: center; font-size: 12px; line-height: 1.7; color: #73808a; margin: 12px 0 0; }
-  .gala-error { color: #a80922; font-size: 14px; margin: 12px 0; }
-  .gala-verify { margin-top: 16px; text-align: center; }
-  .gala-verify-title { font-weight: 700; margin: 0 0 10px; }
-  .gala-turnstile { display: flex; justify-content: center; min-height: 65px; }
-  .gala-verify-cancel { margin-top: 8px; background: none; border: 0; color: #73808a; font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
-  .gala-demo { padding: 8px; background: #fff0cf; color: #634c18; font-size: 13px; }
-  .gala-success { text-align: center; padding-top: 8px; }
-  .gala-success .gala-check { display: grid; place-items: center; width: 64px; height: 64px; border: 2px solid #f8d58b; border-radius: 50%; background: #fff3d9; color: #d59a1c; margin: 8px auto 16px; }
-  .gala-check svg { width: 34px; height: 34px; stroke-width: 3; }
   @media (max-width: 767px) {
     .gala-recruit {
       min-height: 100vh;
@@ -76,11 +54,6 @@
     .gala-photo { border-radius: 16px; }
     .gala-intro { padding: 24px 0; }
     .gala-recap { grid-column: 1 / -1; border: 1px solid #bb7755; border-radius: 12px; max-width: 480px; width: 100%; margin: auto; }
-    .gala-dialog { inset: 0; margin: auto; border-radius: 22px; }
-  }
-  @media (prefers-reduced-motion: no-preference) {
-    .gala-dialog[open] { animation: gala-sheet-in .2s ease-out; }
-    @keyframes gala-sheet-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
   }
 </style>
 <section class="gala-home" id="home-events" aria-label="{{ gala.event_label }}">
@@ -113,37 +86,5 @@
     <a class="gala-btn" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
   </div>
   <div class="gala-sticky" id="gala-sticky" hidden><button class="gala-btn" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify_short }}</button></div>
-  <dialog class="gala-dialog" id="gala-dialog" aria-labelledby="gala-dialog-title">
-    <span class="gala-handle" aria-hidden="true"></span>
-    <button class="gala-close" type="button" data-gala-close aria-label="{{ gala.close }}">×</button>
-    <p class="gala-demo" id="gala-demo" hidden>{{ gala.demo }}</p>
-    <form id="gala-subscribe" method="post" data-endpoint="{{ site.gala_subscription_endpoint | default: '' | escape }}"
-          data-required="{{ gala.required | escape }}"
-          data-unavailable="{{ gala.unavailable | escape }}" data-error="{{ gala.error | escape }}"
-          data-submitting="{{ gala.submitting | escape }}"
-          data-sitekey="{{ site.turnstile_site_key | default: '' | escape }}" data-lang="{% if page.lang == 'en' %}en{% else %}zh-cn{% endif %}"
-          data-verify-failed="{{ gala.verify_failed | escape }}">
-      <p class="gala-eyebrow">{{ gala.event_label }}</p>
-      <h2 id="gala-dialog-title" tabindex="-1">{{ gala.form_title }}</h2>
-      <label for="gala-email">{{ gala.email }}</label>
-      <input id="gala-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
-      <input class="gala-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="gala-error" id="gala-error" role="alert" hidden></p>
-      <button class="gala-btn" type="submit">{{ gala.submit }}</button>
-      <div class="gala-verify" id="gala-verify" hidden>
-        <p class="gala-verify-title">{{ gala.verify_title }}</p>
-        <div class="gala-turnstile" id="gala-turnstile"></div>
-        <button class="gala-verify-cancel" type="button" id="gala-verify-cancel">{{ gala.cancel }}</button>
-      </div>
-      <p class="gala-footnote">{{ gala.purpose }}<br>{{ gala.no_reservation }}</p>
-    </form>
-    <div class="gala-success" id="gala-success" hidden>
-      <span class="gala-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>
-      <h2 id="gala-success-title" tabindex="-1">{{ gala.success }}</h2>
-      <p class="gala-success-note">{{ gala.success_note }}</p>
-      <button class="gala-btn" type="button" data-gala-close>{{ gala.done }}</button>
-      <p class="gala-footnote">{{ gala.no_reservation }}</p>
-    </div>
-  </dialog>
+  {% include gala-ticket-alert-dialog.html %}
 </section>
-<script src="{{ '/assets/js/home-events.js' | relative_url }}" defer></script>

@@ -1,6 +1,7 @@
 // Native dialog + optional JSON endpoint; no backend or dependencies required.
 (function() {
-  const root = document.getElementById('home-events');
+  const home = document.getElementById('home-events');
+  const root = document.getElementById('gala-alert-widget');
   if (!root) return;
   const dialog = root.querySelector('#gala-dialog');
   const form = root.querySelector('#gala-subscribe');
@@ -17,7 +18,7 @@
   let opener;
   let busy = false;
 
-  root.querySelectorAll('[data-gala-open]').forEach((button) => {
+  document.querySelectorAll('[data-gala-open]').forEach((button) => {
     button.addEventListener('click', () => {
       opener = button;
       if (!busy) {
@@ -198,21 +199,27 @@
       },
     });
   });
-  const recruitLink = root.querySelector('a[href="#gala-recruit"]');
+  const recruitLink = home ?
+    home.querySelector('a[href="#gala-recruit"]') : null;
   if (recruitLink) {
     recruitLink.addEventListener('click', (event) => {
       event.preventDefault();
-      root.querySelector('#gala-recruit').scrollIntoView({
+      home.querySelector('#gala-recruit').scrollIntoView({
         behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ?
           'instant' : 'smooth',
       });
     });
   }
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => {
-      const visible = !entry.isIntersecting && entry.boundingClientRect.top < 0;
-      root.querySelector('#gala-sticky').hidden = !visible;
-      document.body.classList.toggle('gala-sticky-visible', visible);
-    }).observe(root.querySelector('#gala-primary'));
+  if (home && 'IntersectionObserver' in window) {
+    const primary = home.querySelector('#gala-primary');
+    const sticky = home.querySelector('#gala-sticky');
+    if (primary && sticky) {
+      new IntersectionObserver(([entry]) => {
+        const visible = !entry.isIntersecting &&
+          entry.boundingClientRect.top < 0;
+        sticky.hidden = !visible;
+        document.body.classList.toggle('gala-sticky-visible', visible);
+      }).observe(primary);
+    }
   }
 })();

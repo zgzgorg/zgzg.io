@@ -585,7 +585,8 @@ p.black-p {
 }
 
 .gala-bg{
-    background-image: url('https://res.cloudinary.com/zaigezaigu/image/upload/v1766560478/zgzg-io-website/2026%E6%98%A5%E6%99%9A/gala-bg-2.jpg');
+    background-image: url('/images/2027-gala/recruitment-840.webp');
+    background-position: center top;
   
     // @media screen and (max-width: 768px) {
     //     background: url('https://res.cloudinary.com/zaigezaigu/image/upload/v1736201689/web_poster_0106_jujrnp.jpg');
@@ -595,10 +596,10 @@ p.black-p {
     // }
     
     @media screen and (min-width: 769px) and (max-width: 1800px) {
-        background: url('https://res.cloudinary.com/zaigezaigu/image/upload/v1766560478/zgzg-io-website/2026%E6%98%A5%E6%99%9A/gala-bg-2.jpg');
+        background: url('/images/2027-gala/recruitment-840.webp');
         background-repeat: no-repeat;
         background-size: cover;
-        background-position: center;
+        background-position: center top;
     }
       
     

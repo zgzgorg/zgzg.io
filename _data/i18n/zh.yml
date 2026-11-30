@@ -130,15 +130,14 @@ mf_hero:
 
 # _includes/2027-spring-event-info.html
 gala_2027:
-  title: 2027载歌在谷春节联欢晚会节目及主持人招募
+  title: 2027载歌在谷春节联欢晚会购票
   subtitle: 2027 ZaiGeZaiGu Spring Festival Gala
   lines:
-    - <b>海选报名：</b><span class="event-date">2026/09/25</span> 开始，<span class="event-date event-date-deadline">2026/11/15 截止</span>
-    - <b>海选结果：</b><span class="event-date">2026/11/22</span>；节目及主持人入选结果：<span class="event-date">2026/12/20</span>
-    - <b>线下 Audition：</b><span class="event-date">2026/12/05 - 12/06</span>，Bayside Performing Arts Center（暂定）
-  note: 节目（小品除外）及主持人须参加现场评审方可录取；小品类节目于2027年1月单独评审，时间地点待定。
+    - <b>报名状态：</b><span class="event-date event-date-deadline">节目及主持人报名已截止</span>
+    - <b>现开放票务：</b><span class="event-date">VIP 早鸟票限量 8 折</span>，春晚最佳座位 · 预审节目抢先看
+  note: 一张票，双重体验。限量发售，先到先得。
   show: <b>春晚：</b><span class="event-date">2027/02/12</span> 晚技术彩排；<span class="event-date">2027/02/13</span> 全天彩排及演出，San Jose Center for the Performing Arts (SJCPA)
-  button: 报名节目及主持人
+  button: 抢购 VIP 早鸟票 · 立省 20%
 
 # _includes/programmes.html 和 _includes/friends.html
 programmes:

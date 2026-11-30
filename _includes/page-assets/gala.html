@@ -95,8 +95,23 @@
         color: #fff;
     }
 
+    .ticket-action .ticket-alert-btn {
+        display: table;
+        margin: 0.75rem auto 0;
+        background: transparent;
+        color: var(--gala-red);
+        border: 1px solid currentColor;
+        box-shadow: none;
+    }
+
+    .ticket-action .ticket-alert-btn:hover {
+        background: var(--gala-red);
+        color: #fff;
+    }
+
     /* ===== 购票按钮区与下方红线的视觉间距 ===== */
     .ticket-action {
+        text-align: center;
         margin-bottom: 3.5rem; /* 关键：拉开与 about-gala 顶部红线的距离 */
     }
 
@@ -328,7 +343,6 @@
         }
 
         .ticket-action {
-            text-align: center;
             margin-top: 1rem;
         }
 
