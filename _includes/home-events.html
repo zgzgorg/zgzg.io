@@ -85,11 +85,7 @@
 </style>
 <section class="gala-home" id="home-events" aria-label="{{ gala.event_label }}">
   <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
-    <symbol id="gala-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
-    <symbol id="gala-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 8l11-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="17" cy="16" rx="3" ry="2"/></symbol>
-    <symbol id="gala-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></symbol>
-    <symbol id="gala-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3ZM16 4a3 3 0 0 1 0 6M18 14a5 5 0 0 1 4 5v2"/></symbol>
-    <symbol id="gala-chevron" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+    <symbol id="gala-ticket" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 0 4v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4a2 2 0 0 1 0-4V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2zM13 4v2m0 4v2m0 4v2"/></symbol>
   </defs></svg>
   <div class="gala-hero">
     <div class="gala-hero-inner">
@@ -100,8 +96,7 @@
         <p class="gala-date"><time datetime="2027-02-13">{{ gala.date }}</time></p>
         <p class="gala-venue">San Jose Center for<br>the Performing Arts</p>
         <div class="gala-actions">
-          <button class="gala-btn gala-btn-gold" id="gala-primary" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify }}</button>
-          <a class="gala-btn gala-btn-outline" href="#gala-recruit"><svg aria-hidden="true"><use href="#gala-people"/></svg>{{ gala.join }}</a>
+          <a class="gala-btn gala-btn-gold" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
         </div>
       </div>
       <a class="gala-recap" href="https://m.youtube.com/watch?v=Rw0VrEkuz3Q" target="_blank" rel="noopener noreferrer">
@@ -111,47 +106,8 @@
   </div>
   <div class="gala-recruit" id="gala-recruit">
     <p class="gala-eyebrow">{{ gala.recruit_label }}</p>
-    <h2>{{ gala.recruit_title }}</h2>
-    {% for role in gala.roles %}
-      <a class="gala-role" href="{% if role.icon == 'people' %}https://d.zgzg.io/gala-signup{% else %}https://d.zgzg.io/2027cnyg/signup{% endif %}">
-        <span class="gala-role-icon"><svg aria-hidden="true"><use href="#gala-{{ role.icon }}"/></svg></span>
-        <span><strong>{{ role.title }}</strong><small>{{ role.description }}</small><em>{{ role.badge }}</em></span>
-        <svg aria-hidden="true"><use href="#gala-chevron"/></svg>
-      </a>
-    {% endfor %}
+    <h2>{{ gala.ticket_title }}</h2>
+    <p>{{ gala.ticket_description }}</p>
+    <a class="gala-btn" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
   </div>
-  <div class="gala-sticky" id="gala-sticky" hidden><button class="gala-btn" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify_short }}</button></div>
-  <dialog class="gala-dialog" id="gala-dialog" aria-labelledby="gala-dialog-title">
-    <span class="gala-handle" aria-hidden="true"></span>
-    <button class="gala-close" type="button" data-gala-close aria-label="{{ gala.close }}">×</button>
-    <p class="gala-demo" id="gala-demo" hidden>{{ gala.demo }}</p>
-    <form id="gala-subscribe" method="post" data-endpoint="{{ site.gala_subscription_endpoint | default: '' | escape }}"
-          data-required="{{ gala.required | escape }}"
-          data-unavailable="{{ gala.unavailable | escape }}" data-error="{{ gala.error | escape }}"
-          data-submitting="{{ gala.submitting | escape }}"
-          data-sitekey="{{ site.turnstile_site_key | default: '' | escape }}" data-lang="{% if page.lang == 'en' %}en{% else %}zh-cn{% endif %}"
-          data-verify-failed="{{ gala.verify_failed | escape }}">
-      <p class="gala-eyebrow">{{ gala.event_label }}</p>
-      <h2 id="gala-dialog-title" tabindex="-1">{{ gala.form_title }}</h2>
-      <label for="gala-email">{{ gala.email }}</label>
-      <input id="gala-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
-      <input class="gala-hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="gala-error" id="gala-error" role="alert" hidden></p>
-      <button class="gala-btn" type="submit">{{ gala.submit }}</button>
-      <div class="gala-verify" id="gala-verify" hidden>
-        <p class="gala-verify-title">{{ gala.verify_title }}</p>
-        <div class="gala-turnstile" id="gala-turnstile"></div>
-        <button class="gala-verify-cancel" type="button" id="gala-verify-cancel">{{ gala.cancel }}</button>
-      </div>
-      <p class="gala-footnote">{{ gala.purpose }}<br>{{ gala.no_reservation }}</p>
-    </form>
-    <div class="gala-success" id="gala-success" hidden>
-      <span class="gala-check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>
-      <h2 id="gala-success-title" tabindex="-1">{{ gala.success }}</h2>
-      <p class="gala-success-note">{{ gala.success_note }}</p>
-      <button class="gala-btn" type="button" data-gala-close>{{ gala.done }}</button>
-      <p class="gala-footnote">{{ gala.no_reservation }}</p>
-    </div>
-  </dialog>
 </section>
-<script src="{{ '/assets/js/home-events.js' | relative_url }}" defer></script>

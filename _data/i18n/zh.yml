@@ -55,11 +55,11 @@ home:
   events_slide: 幻灯片
   events_choose: 选择活动
   music_slide: "1 / 2：音乐节"
-  gala_slide: "2 / 2：春晚招募"
+  gala_slide: "2 / 2：春晚购票"
   music_dot: 音乐节 · 购票
-  gala_dot: 春晚 · 节目及主持人报名
-  gala_poster_label: 2027春晚海报：报名节目及主持人
-  gala_poster_alt: 2027载歌在谷春节联欢晚会节目及主持人招募海报，报名截止2026年11月15日，官网 https://zgzg.io
+  gala_dot: 春晚 · VIP 票
+  gala_poster_label: 2027春晚海报：VIP 票及 Audition 观赏
+  gala_poster_alt: 2027载歌在谷春节联欢晚会海报：现开放 VIP 票，可观看 Audition。官网 https://zgzg.io
   gala_site: 官网：https://zgzg.io
   logos_heading: 我们的志愿者们主要来自硅谷科技圈
   logos_companies: 看看有没有你的同事
@@ -84,33 +84,11 @@ gala_home:
   title: 载歌在谷
   subtitle: 羊年春晚
   date: 2027.02.13 · 周六
-  notify: 开票时通知我
-  notify_short: 开票通知
-  join: 报名节目 / 主持人 / 志愿者
+  buy: 抢购 VIP 早鸟票 · 立省 20%
   recap: 2026 春晚精彩回顾
-  recruit_label: 2027 春晚 · 招募进行中
-  recruit_title: 台前幕后，<br>都有你的位置
-  roles:
-    - { icon: music, title: 节目招募, description: 歌舞 · 器乐 · 戏剧 · 创意表演, badge: 11.15 截止 }
-    - { icon: mic, title: 主持人招募, description: 用你的声音，串起整场精彩, badge: 11.15 截止 }
-    - { icon: people, title: 志愿者招募, description: 宣传 · 摄制 · 舞台 · 后勤, badge: 招募中 }
-  form_title: 开票时，<br>第一时间告诉你
-  email: 邮箱
-  submit: 订阅开票通知
-  submitting: 正在提交…
-  verify_title: 请完成真人验证
-  verify_failed: 真人验证没有通过，请再试一次。
-  cancel: 取消
-  purpose: 仅用于本次春晚票务通知。
-  no_reservation: 订阅不代表购票或留座。
-  success: 请查收确认邮件
-  success_note: 我们已向你的邮箱发送了一封确认邮件。请点击邮件里的按钮，再在打开的页面上点「确认订阅」，订阅才会生效。没收到请查看垃圾邮件。
-  done: 完成
-  close: 关闭
-  required: 请填写邮箱。
-  unavailable: 开票提醒订阅暂未开放，请稍后再试。
-  error: 提交失败，请稍后重试。
-  demo: 演示模式：不会保存联系方式或发送通知。
+  recruit_label: 2027 春晚 · 报名已截止
+  ticket_title: VIP 早鸟票开售 · 限量 8 折
+  ticket_description: 一张票，双重体验：享春晚最佳座位，预审节目抢先看。限量发售，先到先得。
 
 mf_hero:
   poster_label: 音乐节海报：打开购票窗口
