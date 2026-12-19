@@ -1,0 +1,42 @@
+# 春晚页舞台照片。中文页用 caption_zh / alt_zh，英文页用 caption_en / alt_en。
+- image: /images/2026-gala/highlights/lion-dance.webp
+  caption_zh: 舞狮与功夫
+  caption_en: Lion dance and kung fu
+  alt_zh: 春晚舞台上的舞狮和少年功夫表演
+  alt_en: Lion dancers and young martial artists on the gala stage
+- image: /images/2026-gala/highlights/martial-arts.webp
+  caption_zh: 武术《龙的传人》
+  caption_en: Martial arts
+  alt_zh: 少年武术队在春晚舞台上集体亮相
+  alt_en: A youth martial arts troupe performing on the gala stage
+- image: /images/2026-gala/highlights/dai-dance.webp
+  caption_zh: 民族舞蹈
+  caption_en: Folk dance
+  alt_zh: 演员在竹竿布景前表演民族舞蹈
+  alt_en: Dancers performing a folk dance with bamboo poles on stage
+- image: /images/2026-gala/highlights/opera-dance.webp
+  caption_zh: 戏曲舞蹈
+  caption_en: Chinese opera dance
+  alt_zh: 头戴翎子的演员在春晚舞台上表演戏曲舞蹈
+  alt_en: Dancers in traditional opera costumes performing on stage
+- image: /images/2026-gala/highlights/orchestra.webp
+  caption_zh: 民族乐团
+  caption_en: Chinese orchestra
+  alt_zh: 民族乐团在春晚舞台上演奏
+  alt_en: A Chinese orchestra performing on the gala stage
+- image: /images/2026-gala/highlights/traditional-ensemble.webp
+  caption_zh: 汉服乐舞
+  caption_en: Traditional music and dance
+  alt_zh: 身着汉服的演员在春晚舞台上演奏传统乐器
+  alt_en: Musicians in traditional dress playing Chinese instruments on stage
+- image: /images/2026-gala/highlights/kunqu.webp
+  caption_zh: 昆曲《迎春》
+  caption_en: Kunqu opera
+  alt_zh: 昆曲演员在春晚舞台上表演《迎春》
+  alt_en: Kunqu opera performers on the gala stage
+- image: /images/2026-gala/highlights/folk-song.webp
+  portrait: true
+  caption_zh: 民族声乐
+  caption_en: Folk singing
+  alt_zh: 身着民族服饰的歌手在春晚舞台上演唱
+  alt_en: A singer in traditional dress performing on the gala stage

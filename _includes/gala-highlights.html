@@ -1,0 +1,39 @@
+{%- comment -%}
+  春晚舞台照片。中文 _layouts/gala.html 和英文 pages/en/gala.html 共用。
+  include.lang 为 en 时显示英文标题和说明。
+{%- endcomment -%}
+{%- assign gallery_lang = include.lang | default: "zh" -%}
+<div id="gala-highlights" class="tab-content fade-in">
+    <div class="container pt-6 pb-6">
+        <div class="row">
+            <div class="col pb-3 text-center">
+                {% if gallery_lang == "en" %}
+                <h1 class="underline">See the Gala on Stage</h1>
+                <p class="custom-text-style mt-3 px-3">
+                    Dance, music, martial arts, and opera from the ZaiGeZaiGu Lunar New Year Gala.<br>
+                    A live stage show for families and friends, with or without Chinese.
+                </p>
+                {% else %}
+                <h1 class="underline">舞台上的春晚</h1>
+                <p class="custom-text-style mt-3 px-3">
+                    舞蹈、民乐、武术与戏曲同台。<br>
+                    欢迎和家人朋友一起来现场看一场热闹的春节晚会。
+                </p>
+                {% endif %}
+            </div>
+        </div>
+        <div class="gala-highlights-grid">
+            {% for photo in site.data.gala-highlights %}
+            <figure class="gala-highlight-card{% if photo.portrait %} is-portrait{% endif %}">
+                <img src="{{ photo.image }}"
+                     alt="{% if gallery_lang == 'en' %}{{ photo.alt_en }}{% else %}{{ photo.alt_zh }}{% endif %}"
+                     loading="lazy"
+                     decoding="async">
+                <figcaption>
+                    {% if gallery_lang == "en" %}{{ photo.caption_en }}{% else %}{{ photo.caption_zh }}{% endif %}
+                </figcaption>
+            </figure>
+            {% endfor %}
+        </div>
+    </div>
+</div>

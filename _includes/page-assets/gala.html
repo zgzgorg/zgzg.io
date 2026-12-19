@@ -153,10 +153,52 @@
     .fade-in:nth-child(4) { animation-delay: 0.4s; }
 
     /* ===== 区块背景 ===== */
-    #about-gala, #gala-audition {
+    #about-gala, #gala-highlights, #gala-audition {
         background: linear-gradient(to bottom right, #fff7f7, #fff2e6);
         border-top: 4px solid var(--gala-red);
         border-bottom: 4px solid var(--gala-red);
+    }
+
+    .gala-highlights-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .gala-highlight-card {
+        margin: 0;
+        background: #fff;
+        border: 2px solid rgba(255, 215, 0, 0.3);
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    .gala-highlight-card img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+        object-position: center;
+        background: #111;
+    }
+
+    .gala-highlight-card.is-portrait img {
+        object-position: center 72%;
+    }
+
+    .gala-highlight-card figcaption {
+        padding: 0.7rem 0.9rem 0.85rem;
+        color: var(--gala-red);
+        font-weight: 600;
+        text-align: center;
+    }
+
+    @media (min-width: 768px) {
+        .gala-highlights-grid {
+            grid-template-columns: 1fr 1fr;
+            gap: 1.25rem;
+        }
     }
 
     /* ===== 小屏优化 ===== */
