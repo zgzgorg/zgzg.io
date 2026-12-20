@@ -69,7 +69,7 @@
         <p class="gala-date"><time datetime="2027-02-13">{{ gala.date }}</time></p>
         <p class="gala-venue">San Jose Center for<br>the Performing Arts</p>
         <div class="gala-actions">
-          <button class="gala-btn gala-btn-outline" id="gala-primary" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify }}</button>
+          <a class="gala-btn gala-btn-gold" id="gala-primary" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
         </div>
       </div>
       <a class="gala-recap" href="https://m.youtube.com/watch?v=Rw0VrEkuz3Q" target="_blank" rel="noopener noreferrer">
@@ -81,7 +81,8 @@
     <p class="gala-eyebrow">{{ gala.recruit_label }}</p>
     <h2>{{ gala.ticket_title }}</h2>
     <p>{{ gala.ticket_description }}</p>
+    <a class="gala-btn" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
   </div>
-  <div class="gala-sticky" id="gala-sticky" hidden><button class="gala-btn" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify_short }}</button></div>
+  <div class="gala-sticky" id="gala-sticky" hidden><a class="gala-btn" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a></div>
   {% include gala-ticket-alert-dialog.html %}
 </section>
