@@ -159,6 +159,34 @@
         border-bottom: 4px solid var(--gala-red);
     }
 
+    .gala-about-copy {
+        max-width: 40rem;
+        margin: 0.35rem auto 0;
+        padding: 1.35rem 1.6rem;
+        background: #fff;
+        border: 1px solid rgba(179, 0, 0, 0.14);
+        border-radius: 14px;
+        box-shadow: 0 4px 16px rgba(179, 0, 0, 0.06);
+    }
+
+    .gala-about-copy p {
+        margin: 0;
+        color: #333;
+        font-size: 1.05rem;
+        line-height: 1.75;
+        text-align: justify;
+        text-align-last: left;
+        hyphens: manual;
+    }
+
+    .gala-about-copy p + p {
+        margin-top: 0.9rem;
+    }
+
+    #gala-highlights .gala-about-copy {
+        margin-bottom: 0.25rem;
+    }
+
     .gala-highlights-grid {
         display: grid;
         grid-template-columns: 1fr;
@@ -348,11 +376,21 @@
         cursor: pointer;
     }
 
-    .gala-section-title {
+    .home-section-header .gala-section-title {
         color: var(--gala-red);
         font-weight: 700;
         margin-bottom: 1rem;
         text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        line-height: 1.3;
+        letter-spacing: 0.5px;
+        }
+
+    .home-section-header .gala-section-title span {
+        display: inline;
+        }
+
+    .home-section-header .gala-section-title span + span::before {
+        content: " ";
         }
 
     .event-info-line {
@@ -360,6 +398,14 @@
         color: #555;
         line-height: 1.6;
         margin-bottom: 0.5rem;
+        }
+
+    .ticket-promo {
+        color: #7a1420;
+        font-size: 1.05rem;
+        line-height: 1.55;
+        margin: 0.85rem auto 0;
+        max-width: 28em;
         }
 
     .ticket-action .ticket-btn {
@@ -373,8 +419,29 @@
         margin-bottom: 0.4rem;
     }
 
+    @media (max-width: 991.98px) {
+        .gala-about-copy {
+            padding: 1.2rem 1.35rem;
+        }
+
+        .home-section-header .gala-section-title {
+            font-size: 1.7rem;
+            letter-spacing: 0;
+            line-height: 1.35;
+            padding: 0 8px;
+        }
+
+        .home-section-header .gala-section-title span {
+            display: block;
+        }
+
+        .home-section-header .gala-section-title span + span::before {
+            content: none;
+        }
+    }
+
     @media (max-width: 767.98px) {
-        .gala-section-title {
+        .home-section-header .gala-section-title {
             font-size: 1.4rem;
             text-align: center;
         }
@@ -384,17 +451,37 @@
             text-align: center; /* 手机上居中，更易读 */
         }
 
+        .ticket-promo {
+            font-size: 1rem;
+            padding: 0 8px;
+        }
+
         .ticket-action {
             margin-top: 1rem;
         }
 
         .ticket-btn {
-            width: 70%;
-            max-width: 220px;
+            width: 86%;
+            max-width: 260px;
         }
 
         .ticket-faq p {
             text-align: center;
+        }
+
+        .gala-about-copy {
+            margin-left: 12px;
+            margin-right: 12px;
+            padding: 1rem 1.05rem;
+        }
+
+        .gala-about-copy p {
+            font-size: 0.98rem;
+            line-height: 1.7;
+        }
+
+        html[lang="en"] .gala-about-copy p {
+            text-align: left;
         }
     }
 

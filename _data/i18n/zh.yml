@@ -57,9 +57,9 @@ home:
   music_slide: "1 / 2：音乐节"
   gala_slide: "2 / 2：春晚购票"
   music_dot: 音乐节 · 购票
-  gala_dot: 春晚 · VIP 票
-  gala_poster_label: 2027春晚海报：VIP 票及 Audition 观赏
-  gala_poster_alt: 2027载歌在谷春节联欢晚会海报：现开放 VIP 票，可观看 Audition。官网 https://zgzg.io
+  gala_dot: 春晚 · 1/10 前 8 折
+  gala_poster_label: 2027春晚海报：门票开售，1/10 前全场 8 折
+  gala_poster_alt: 2027载歌在谷春节联欢晚会海报：所有门票现已开售，1/10 前全场 8 折。官网 https://zgzg.io
   gala_site: 官网：https://zgzg.io
   logos_heading: 我们的志愿者们主要来自硅谷科技圈
   logos_companies: 看看有没有你的同事
@@ -84,13 +84,14 @@ gala_home:
   title: 载歌在谷
   subtitle: 羊年春晚
   date: 2027.02.13 · 周六
-  buy: 立即抢票
+  buy: 立即抢票 · 8 折
+  promo: 1/10 前全场 8 折<br>整个春晚最大折扣
   notify: 开票时通知我
   notify_short: 开票通知
   recap: 2026 春晚精彩回顾
   recruit_label: 2027 春晚 · 报名已截止
-  ticket_title: 门票现已开售<br>座位有限，先到先得
-  ticket_description: 湾区年度春节晚会，现在订座，现场见。
+  ticket_title: 1/10 前全场 8 折<br>整个春晚最大折扣
+  ticket_description: 门票已开售，座位有限，先到先得。
   form_title: 开票时，<br>第一时间告诉你
   email: 邮箱
   submit: 订阅开票通知
@@ -134,10 +135,10 @@ gala_2027:
   subtitle: 2027 ZaiGeZaiGu Spring Festival Gala
   lines:
     - <b>报名状态：</b><span class="event-date event-date-deadline">节目及主持人报名已截止</span>
-    - <b>现开放票务：</b><span class="event-date">VIP 早鸟票限量 8 折</span>，春晚最佳座位 · 预审节目抢先看
-  note: 一张票，双重体验。限量发售，先到先得。
+    - <b>现开放票务：</b><span class="event-date">1/10 前全场 8 折</span>，整个春晚期间最大折扣
+  note: 所有门票现已开售。座位有限，先到先得。
   show: <b>春晚：</b><span class="event-date">2027/02/12</span> 晚技术彩排；<span class="event-date">2027/02/13</span> 全天彩排及演出，San Jose Center for the Performing Arts (SJCPA)
-  button: 抢购 VIP 早鸟票 · 立省 20%
+  button: 立即抢票 · 8 折
 
 # _includes/programmes.html 和 _includes/friends.html
 programmes:
