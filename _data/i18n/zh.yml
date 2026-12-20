@@ -84,13 +84,13 @@ gala_home:
   title: 载歌在谷
   subtitle: 羊年春晚
   date: 2027.02.13 · 周六
-  buy: 抢购 VIP 早鸟票 · 立省 20%
+  buy: 立即抢票
   notify: 开票时通知我
   notify_short: 开票通知
   recap: 2026 春晚精彩回顾
   recruit_label: 2027 春晚 · 报名已截止
-  ticket_title: 限量VIP早鸟席位<br>现已开启，先到先得
-  ticket_description: 一张票，双重体验：享春晚最佳座位，预审节目抢先看。限量发售，先到先得。
+  ticket_title: 门票现已开售<br>座位有限，先到先得
+  ticket_description: 湾区年度春节晚会，现在订座，现场见。
   form_title: 开票时，<br>第一时间告诉你
   email: 邮箱
   submit: 订阅开票通知
