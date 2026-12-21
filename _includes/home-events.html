@@ -17,7 +17,9 @@
   .gala-title span { display: block; }
   .gala-home:lang(en) .gala-title { font-size: clamp(32px, 7vw, 48px); }
   .gala-date { font-size: 21px; font-weight: 600; margin: 0 0 4px; }
-  .gala-venue { color: #fff8e9; font-size: 15px; line-height: 1.5; margin: 0 auto 26px; max-width: 270px; }
+  .gala-venue { color: #fff8e9; font-size: 15px; line-height: 1.5; margin: 0 auto 12px; max-width: 270px; }
+  .gala-promo { color: #ffe4ad; font-size: 16px; font-weight: 700; line-height: 1.45; margin: 0 auto 18px; max-width: 22em; }
+  .gala-recruit p { color: #5c3a3e; }
   .gala-actions { display: grid; grid-template-columns: 1fr; gap: 12px; max-width: 440px; margin: auto; }
   .gala-btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 14px; border: 1px solid transparent; border-radius: 10px; cursor: pointer; font-size: 16px; font-weight: 600; line-height: 1.4; text-align: center; background: var(--gala-red); color: #fff; width: 100%; }
   .gala-btn:hover { background: #87091b; color: #fff; }
@@ -43,11 +45,11 @@
   .gala-sticky .gala-btn { max-width: 480px; margin: auto; }
   body.gala-sticky-visible { padding-bottom: 88px; }
   @media (max-width: 767px) {
-    .gala-recruit {
-      min-height: 100vh;
-      min-height: 100dvh;
-      padding-bottom: calc(104px + env(safe-area-inset-bottom));
-    }
+    .gala-intro { padding: 12px 20px 22px; }
+    .gala-promo { font-size: 15px; }
+    .gala-recruit { min-height: 100vh; min-height: 100dvh; padding: 36px 20px calc(104px + env(safe-area-inset-bottom)); }
+    .gala-recruit h2 { font-size: 28px; margin-bottom: 16px; }
+    .gala-btn { font-size: 15px; padding: 12px 12px; }
   }
   @media (min-width: 768px) {
     .gala-hero-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; max-width: 1140px; margin: auto; padding: 44px 24px; gap: 36px; }
@@ -55,10 +57,17 @@
     .gala-intro { padding: 24px 0; }
     .gala-recap { grid-column: 1 / -1; border: 1px solid #bb7755; border-radius: 12px; max-width: 480px; width: 100%; margin: auto; }
   }
+  @media (min-width: 768px) and (max-width: 991px) {
+    .gala-hero-inner { gap: 24px; padding: 32px 20px; }
+    .gala-home:lang(en) .gala-title { font-size: 32px; }
+    .gala-promo { font-size: 15px; }
+    .gala-recruit h2 { font-size: 30px; }
+  }
 </style>
 <section class="gala-home" id="home-events" aria-label="{{ gala.event_label }}">
   <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
     <symbol id="gala-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+    <symbol id="gala-ticket" viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 0 4v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4a2 2 0 0 1 0-4V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2zM13 4v2m0 4v2m0 4v2"/></symbol>
   </defs></svg>
   <div class="gala-hero">
     <div class="gala-hero-inner">
@@ -68,8 +77,9 @@
         <h1 class="gala-title"><span>{{ gala.title }}</span><span>{{ gala.subtitle }}</span></h1>
         <p class="gala-date"><time datetime="2027-02-13">{{ gala.date }}</time></p>
         <p class="gala-venue">San Jose Center for<br>the Performing Arts</p>
+        <p class="gala-promo">{{ gala.promo }}</p>
         <div class="gala-actions">
-          <button class="gala-btn gala-btn-outline" id="gala-primary" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify }}</button>
+          <a class="gala-btn gala-btn-gold" id="gala-primary" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
         </div>
       </div>
       <a class="gala-recap" href="https://m.youtube.com/watch?v=Rw0VrEkuz3Q" target="_blank" rel="noopener noreferrer">
@@ -81,7 +91,8 @@
     <p class="gala-eyebrow">{{ gala.recruit_label }}</p>
     <h2>{{ gala.ticket_title }}</h2>
     <p>{{ gala.ticket_description }}</p>
+    <a class="gala-btn" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a>
   </div>
-  <div class="gala-sticky" id="gala-sticky" hidden><button class="gala-btn" type="button" data-gala-open><svg aria-hidden="true"><use href="#gala-bell"/></svg>{{ gala.notify_short }}</button></div>
+  <div class="gala-sticky" id="gala-sticky" hidden><a class="gala-btn" href="https://zgzg.io/tickets"><svg aria-hidden="true"><use href="#gala-ticket"/></svg>{{ gala.buy }}</a></div>
   {% include gala-ticket-alert-dialog.html %}
 </section>

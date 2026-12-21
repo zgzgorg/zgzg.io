@@ -51,9 +51,9 @@ home:
   music_slide: "1 / 2: Music Festival"
   gala_slide: "2 / 2: Gala tickets"
   music_dot: "Music Festival: tickets"
-  gala_dot: "Lunar New Year Gala: VIP tickets"
-  gala_poster_label: "2027 Gala poster: VIP tickets and audition viewing"
-  gala_poster_alt: "Poster in Chinese for the 2027 ZaiGeZaiGu Lunar New Year Gala: VIP tickets are available and include audition viewing. Website: https://zgzg.io"
+  gala_dot: "Lunar New Year Gala: 20% off through Jan 10"
+  gala_poster_label: "2027 Gala poster: tickets on sale, 20% off through Jan 10"
+  gala_poster_alt: "Poster in Chinese for the 2027 ZaiGeZaiGu Lunar New Year Gala: all tickets are on sale, with 20% off through January 10. Website: https://zgzg.io"
   gala_site: "Website: https://zgzg.io"
   logos_heading: Most of our volunteers work in Silicon Valley tech
   logos_companies: Do you see your company?
@@ -77,13 +77,14 @@ gala_home:
   title: ZaiGeZaiGu
   subtitle: Lunar New Year Gala
   date: Saturday · February 13, 2027
-  buy: Get VIP Early-Bird · 20% Off
+  buy: Get tickets · 20% off
+  promo: 20% off through Jan 10<br>Biggest gala discount
   notify: Notify me when tickets open
   notify_short: Ticket alerts
   recap: 2026 Gala Highlights
   recruit_label: 2027 Gala · Applications closed
-  ticket_title: Limited VIP Early-Bird Seats<br>Now on sale!
-  ticket_description: "One ticket, two experiences: premium seats at the Gala plus an exclusive sneak peek at audition performances. Limited quantity, first come, first served."
+  ticket_title: 20% off through Jan 10<br>Biggest gala discount
+  ticket_description: All tickets on sale. Seats going fast.
   form_title: Be first to know<br>when tickets open
   email: Email
   submit: Subscribe to ticket alerts
@@ -126,10 +127,10 @@ gala_2027:
   subtitle: 2027 载歌在谷春节联欢晚会
   lines:
     - '<b>Applications:</b> <span class="event-date event-date-deadline">performer and host applications are closed</span>'
-    - '<b>Tickets:</b> <span class="event-date">VIP Early-Bird · 20% off</span> — premium seats and an exclusive audition sneak peek'
-  note: One ticket, two experiences. Limited quantity, first come, first served.
+    - '<b>Tickets:</b> <span class="event-date">20% off through Jan 10</span> — the biggest discount of the entire gala season'
+  note: All tickets are on sale now. Seats are limited, first come, first served.
   show: '<b>Gala:</b> technical rehearsal on the evening of <span class="event-date">Feb 12, 2027</span>; full-day rehearsal and show on <span class="event-date">Feb 13, 2027</span>, San Jose Center for the Performing Arts (SJCPA)'
-  button: Get VIP Early-Bird · 20% Off
+  button: Get tickets · 20% off
 
 programmes:
   join_title: Join Us
