@@ -32,7 +32,7 @@ footer:
     - { name: About Us, url: /en/about/ }
     - { name: Past Events (Chinese), url: /past-events/ }
     - { name: Board (Chinese), url: /board/ }
-    - { name: IRS W-9 Letter, url: /assets/files/2025-W-9-CBT-dba-ZGZG.pdf, blank: true }
+    - { name: IRS W-9 Letter, url: /assets/files/2026-W-9-ZGZG-Foundation.pdf, blank: true }
   qr:
     close: Close
     name_prefix: "ZaiGeZaiGu on "

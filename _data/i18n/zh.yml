@@ -24,7 +24,7 @@ footer:
   subscribe_button: "前往 Substack 订阅"
   copyright: >-
     © 《载歌在谷》版权所有。<br />
-    《载歌在谷》由 <a href="https://www.cb-t.org/">Community Builder Toolbox, Inc.</a> （一个注册在美国加利福尼亚州的<a href="https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations">501(c)(3) 非营利组织</a>）承办。
+    《载歌在谷》由 ZGZG Foundation（美国国税局认定的 <a href="https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations">501(c)(3)</a> 免税非营利组织）承办。
   links:
     - { name: 春节晚会, url: /gala/ }
     - { name: 歌手赛, url: /singer/ }
@@ -37,7 +37,7 @@ footer:
     - { name: 理事会, url: /board/ }
     - { name: 加入团队, url: /join/ }
     - { name: 关于我们, url: /about/ }
-    - { name: IRS W-9 Letter, url: /assets/files/2025-W-9-CBT-dba-ZGZG.pdf, blank: true }
+    - { name: IRS W-9 Letter, url: /assets/files/2026-W-9-ZGZG-Foundation.pdf, blank: true }
   # 二维码弹窗：标题是 name_prefix + 平台名，图片说明是 alt_prefix + 平台名 + alt_suffix
   qr:
     close: 关闭
